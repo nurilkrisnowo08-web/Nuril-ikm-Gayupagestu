@@ -76,6 +76,6 @@ Ikuti langkah mudah ini untuk menjalankan project di komputer Anda (menggunakan 
 ---
 
 <div align="center">
-  <p>Dibuat dengan ❤️ oleh <a href="https://github.com/nurilkrisnowo08-web"><b>Nuril Krisnowo</b></a></p>
+  <p>Dibuat dengan ❤️ oleh <a href="https://github.com/nurilkrisnowo08-web"><b>Nuril Bukhori,Zulfan Lutfiansyah,Winrat</b></a></p>
   <p>© 2023 PT GAYU WICAKSONO. All rights reserved.</p>
 </div>
